@@ -1,0 +1,14 @@
+<Application x:Class="_121GW.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+  <Application.Resources>
+    <SolidColorBrush x:Key="LcdBg" Color="#B8C7B2"/>
+    <SolidColorBrush x:Key="LcdInk" Color="#1F241F"/>
+    <SolidColorBrush x:Key="LcdDim" Color="#471F241F"/>
+    <SolidColorBrush x:Key="PageBg" Color="#F2F2F7"/>
+    <SolidColorBrush x:Key="CardBg" Color="#FFFFFFFF"/>
+    <SolidColorBrush x:Key="Muted" Color="#6C6C70"/>
+    <FontFamily x:Key="Mono">Consolas, Cascadia Mono, Courier New</FontFamily>
+  </Application.Resources>
+</Application>
